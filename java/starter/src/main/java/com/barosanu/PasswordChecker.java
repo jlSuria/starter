@@ -4,7 +4,7 @@ public class PasswordChecker {
 
     public boolean checkPassword(String password) {
         
-        if (password.length() < 12) {
+        if (password.length() < 14) {
             return false;
         }
 
